@@ -7618,5 +7618,15 @@
     "totalWins": 20935,
     "totalLosses": 14668,
     "totalMatches": 35603
+  },
+  {
+    "date": "2027-01-01",
+    "time": "02:01",
+    "wins": 0,
+    "losses": 0,
+    "matches": 0,
+    "totalWins": 20935,
+    "totalLosses": 14668,
+    "totalMatches": 35603
   }
 ]
